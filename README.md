@@ -1,23 +1,16 @@
 # Julian Piotraszewski | Game Designer
-Nav: About, Contact, Trickstir, Cyberhazard, Goose Genie
 
-## About
-*(insert picture of me)*
-Hello! I am an undergraduate student at Michigan State University and I double-major in both Information Science and Games and Interactive Media. I focus my information science major on learning human-centered design, and I use that in user interface and gameplay system designs when making video games.
+A personal portfolio site showcasing my game design work (made for MI 349 at Michigan State University). Also includes:
+- Responsive layout breakpoints at 600, 900, and 1200px screen widths
+- Light/dark mode toggle that saves your choice in localStorage
+- ScrollReveal page content fade-in effect
 
-Video games have been a hobby of mine from a young age, and it has since become a passion of mine to break down and analyze gameplay systems to understand how they work and how I think they could be improved. I also love playing with friends and using my knowledge to help others succeed. In the future, I hope to help build these kinds of games where people can use their understanding of the world to help one another overcome great challenges.
+## Pages
+| Page | File | Contents |
+| --- | --- | --- |
+| Home | `index.html` | About me, contact info, and project cards linking to each project page |
+| Trickstir | `trickstir.html` | 2D rotation puzzle game made in the MSU Game Design and Development program |
+| Cyberhazard | `cyberhazard.html` | 3D zero-gravity shooter made in a 48-hour game jam |
+| Goose Genie | `goose-genie.html` | 2D puzzle-platformer made by Spartasoft Studio |
 
-## Contact
-japiotras@gmail.com
-https://www.linkedin.com/in/julian-piotraszewski/
-
-## Projects
-### Trickstir
-*(insert picture of project)*
-https://langstonian.itch.io/trickstir
-### Cyberhazard
-*(insert picture of project)*
-https://piotrasz.itch.io/viral-aura
-### Goose Genie
-*(insert picture of project)*
-https://spartasoftstudio.itch.io/goose-genie
+Each project page incluades the project details, a write-up of my work on it, and captioned images of that work.
