@@ -10,42 +10,43 @@
 </head>
 <body>
     <header>
-        <a href="/"><h1>Julian Piotraszewski | Game Designer</h1></a>
-        <nav>
+        <h1>Julian Piotraszewski | Game Designer</h1>
+        <nav aria-label="Primary">
             <ul>
-                <li><a href="#about">About</a></li>
-                <li><a href="#contact">Contact</a></li>
-                <li><a href="#projects">Projects</a></li>
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="trickstir.html">Trickstir</a></li>
+                <li><a href="cyberhazard.html">Cyberhazard</a></li>
+                <li><a href="goose-genie.html">Goose Genie</a></li>
             </ul>
         </nav>
     </header>
-    <button id="light-mode-button">Toggle Light Mode</button>
-    <main class="site">
-        <section id="about">
-            <h2>About</h2>
-            <img id="profile-picture" src="images/Me.jpg" alt="Picture of Julian">
+    <button id="light-mode-button" type="button" aria-pressed="false">Toggle Light Mode</button>
+    <main id="main" class="site">
+        <section id="about" aria-labelledby="about-heading">
+            <h2 id="about-heading">About</h2>
+            <img id="profile-picture" src="images/Me.webp" alt="Picture of Julian">
             <p>Hello! I am an undergraduate student at Michigan State University and I double-major in both Information Science and Games and Interactive Media. I focus my information science major on learning human-centered design, and I use that in user interface and gameplay system designs when making video games.</p>
             <p>Video games have been a hobby of mine from a young age, and it has since become a passion of mine to break down and analyze gameplay systems to understand how they work and how I think they could be improved. I also love playing with friends and using my knowledge to help others succeed. In the future, I hope to help build these kinds of games where people can use their understanding of the world to help one another overcome great challenges.</p>
         </section>
-        <section id="contact">
-            <h2>Contact</h2>
-            <p>Email: japiotras@gmail.com</p>
+        <section id="contact" aria-labelledby="contact-heading">
+            <h2 id="contact-heading">Contact</h2>
+            <p><a href="mailto:japiotras@gmail.com">japiotras@gmail.com</a></p>
             <a href="https://www.linkedin.com/in/julian-piotraszewski/">LinkedIn</a>
         </section>
-        <section id="projects">
-            <h2>Projects</h2>
-            <article class="project-card">
+        <section id="projects" aria-labelledby="projects-heading">
+            <h2 id="projects-heading">Projects</h2>
+            <a class="project-card" href="trickstir.html" aria-label="View the Trickstir project page">
                 <h3>Trickstir</h3>
-                <img src="images/Trickstir.png" alt="Trickstir Image">
-            </article>
-            <article class="project-card">
+                <img src="images/Trickstir.webp" alt="Trickstir title image">
+            </a>
+            <a class="project-card" href="cyberhazard.html" aria-label="View the Cyberhazard project page">
                 <h3>Cyberhazard</h3>
-                <img src="images/Cyberhazard.png" alt="Cyberhazard Image">
-            </article>
-            <article class="project-card">
+                <img src="images/Cyberhazard.webp" alt="Cyberhazard title image">
+            </a>
+            <a class="project-card" href="goose-genie.html" aria-label="View the Goose Genie project page">
                 <h3>Goose Genie</h3>
-                <img src="images/GooseGenie.png" alt="Goose Genie Image">
-            </article>
+                <img src="images/Goose%20Genie.webp" alt="Goose Genie title image">
+            </a>
         </section>
     </main>
 </body>

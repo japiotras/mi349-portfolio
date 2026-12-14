@@ -15,7 +15,7 @@ body {
     background-color: var(--background-color-1);
 }
 
-h1, h2, h3, p, a {
+h1, h2, h3, p, a, dt, dd, figcaption {
     font-family: sans-serif;
     color: var(--text-color);
 }
@@ -25,7 +25,8 @@ h1 {
     background-color: var(--background-color-2);
     border-radius: 10px;
     border: 3px solid var(--highlight-color);
-    padding: 8px;
+    padding: 15px 8px;
+    text-box: trim-both cap alphabetic;
 }
 
 h2 {
@@ -39,13 +40,6 @@ h3 {
 
 p {
     line-height: 1.5;
-}
-
-img {
-    max-width: 100%;
-    height: auto;
-    border-radius: 10px;
-    border: 2px solid var(--text-color);
 }
 
 nav ul {
@@ -70,6 +64,13 @@ nav a {
 nav a:hover {
     background-color: var(--highlight-color);
     color: var(--background-color-1);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 2px solid var(--text-color);
 }
 
 #light-mode-button {
@@ -112,7 +113,7 @@ Only modify the CSS file, do not touch the HTML file unless you need to add clas
     margin-top: 15px;
 }
 
-#contact {
+#contact, .project-details {
     background-color: var(--background-color-2);
     border-radius: 10px;
     padding: 8px 20px 20px 20px;
@@ -143,6 +144,50 @@ Only modify the CSS file, do not touch the HTML file unless you need to add clas
     object-fit: cover;
 }
 
+a.project-card {
+    display: block;
+    text-decoration: none;
+}
+
+a.project-card h3 {
+    text-decoration: underline;
+}
+
+a.project-card:hover, a.project-card:focus-visible {
+    background-color: var(--highlight-color);
+}
+
+a.project-card:hover h3, a.project-card:focus-visible h3 {
+    color: var(--background-color-1);
+}
+
+dt {
+    font-weight: bold;
+}
+
+dd {
+    margin: 0 0 10px;
+}
+
+figure {
+    margin: 20px 0;
+}
+
+figcaption {
+    margin-top: 8px;
+}
+
+.project-hero {
+    display: grid;
+    gap: var(--grid-gap);
+    margin: 20px 0;
+}
+
+.project-hero img, figure img {
+    display: block;
+    width: 100%;
+}
+
 @media (min-width: 600px) {
     :root {
         --page-margin: 30px;
@@ -156,6 +201,12 @@ Only modify the CSS file, do not touch the HTML file unless you need to add clas
 
     #projects {
         grid-template-columns: repeat(2, 1fr);
+    }
+
+    .figure-row {
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        gap: var(--grid-gap);
     }
 }
 
@@ -176,6 +227,11 @@ Only modify the CSS file, do not touch the HTML file unless you need to add clas
 
     #projects {
         grid-template-columns: repeat(3, 1fr);
+    }
+
+    .project-hero {
+        grid-template-columns: 2fr 1fr;
+        align-items: start;
     }
 }
 

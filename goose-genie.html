@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Goose Genie | Julian Piotraszewski Portfolio</title>
+    <script src="scripts.js" defer></script>
+    <script src="https://unpkg.com/scrollreveal" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Julian Piotraszewski | Game Designer</h1>
+        <nav aria-label="Primary">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="trickstir.html">Trickstir</a></li>
+                <li><a href="cyberhazard.html">Cyberhazard</a></li>
+                <li><a href="goose-genie.html" aria-current="page">Goose Genie</a></li>
+            </ul>
+        </nav>
+    </header>
+    <button id="light-mode-button" type="button" aria-pressed="false">Toggle Light Mode</button>
+    <main id="main" class="site">
+        <article aria-labelledby="project-title">
+            <h2 id="project-title">Goose Genie</h2>
+            <div class="project-hero">
+                <img src="images/Goose%20Genie.webp" alt="Goose Genie title image">
+                <section class="project-details" aria-label="Project details">
+                    <dl>
+                        <dt>Roles</dt><dd>Systems Design, UI Design</dd>
+                        <dt>Team Size</dt><dd>80+</dd>
+                        <dt>Duration</dt><dd>4 Months</dd>
+                        <dt>Tools Used</dt><dd>Unity Game Engine, Figma</dd>
+                        <dt>Game Platforms</dt><dd>Windows, macOS</dd>
+                    </dl>
+                    <a href="https://spartasoftstudio.itch.io/goose-genie" target="_blank">Game Download Page</a>
+                </section>
+            </div>
+
+            <p>Goose Genie is a 2D puzzle-platformer that I worked on in Spartasoft Studio, a team of over 80 university students, during the spring of 2024. In this game, you control a goose who has the ability to swap between the three basic states of matter (solid, liquid, and gas) to change your movement and abilities. You use this to traverse the world and confront the genie who cursed you.</p>
+            <p>Before this project was picked up by Spartasoft Studio, I worked in a team of four students to create the original idea for the game to be pitched to the studio. This included the type of game it would be, the player’s abilities, and making a prototype demo of the player’s physics for each form.</p>
+            <p>Once this game was chosen to become the studio’s main project, I worked in the systems design team, where we finalized the abilities of the player. Once that was done, we used those mechanics to create the various objects that the level designers used in making the game world. This included things like the obstacles, traps, and puzzle mechanics that would interact with the various states of matter the player could be in.</p>
+            <figure>
+                <img src="images/Goose%20Genie%20Design%20Spreadsheet.webp" alt="Snippet of the Goose Genie design spreadsheet" loading="lazy">
+                <figcaption>A snippet of the design spreadsheet used to detail every mechanic and coordinate between teams.</figcaption>
+            </figure>
+            <p>Towards the end of the project, I moved over to work on designing the user interface for the whole game in a small team of five people. This involved making several mockups in Figma, receiving direction from both artists and programmers, and collaborating with programmers on the UI implementation.</p>
+            <figure>
+                <img src="images/Goose%20Genie%20In-Level%20UI.webp" alt="Figma mockup of the Goose Genie in-level UI" loading="lazy">
+                <figcaption>A mockup of the in-level UI from our Figma board, with notes about how some other UI elements interact with player actions.</figcaption>
+            </figure>
+        </article>
+    </main>
+</body>
+</html>
